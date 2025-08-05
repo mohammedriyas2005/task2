@@ -1,0 +1,105 @@
+body {
+  background: #1f1a24;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: #f3e5f5;
+  padding-top: 60px;
+}
+
+h1 {
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  color: #fbe9e7;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px #ff6f61;
+}
+
+.display {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  background: #1f1a24;
+  border-radius: 12px;
+  padding: 1.2rem 0;
+  color: #ffab40;
+  box-shadow: inset 0 0 15px #ffab40;
+  font-family: 'Courier New', Courier, monospace;
+  min-width: 320px;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 0.8rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #ff7043, #f4511e);
+  color: #1f1a24;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 112, 67, 0.6);
+  transition: background 0.3s, box-shadow 0.3s;
+  user-select: none;
+}
+
+.btn:disabled {
+  background: #555;
+  color: #bbb;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn:not(:disabled):hover {
+  background: linear-gradient(145deg, #ffa726, #fb8c00);
+  box-shadow: 0 6px 18px rgba(255, 183, 77, 0.8);
+}
+
+.laps-section {
+  max-width: 340px;
+  width: 100%;
+  margin-top: 1.5rem;
+  border-top: 1px solid #3e3e3e;
+  padding-top: 1rem;
+  text-align: left;
+}
+
+.laps-section h2 {
+  font-size: 1.2rem;
+  color: #ffab40;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.laps-list {
+  list-style: decimal inside;
+  padding-left: 0;
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffe0b2;
+}
+
+.laps-list li {
+  background: #2b242f;
+  margin-bottom: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  box-shadow: inset 0 0 8px #6d4c41;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  user-select: text;
+}
